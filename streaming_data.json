@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-08",
   "movies": {
     "Heat_1995": {
       "sources": [
@@ -23387,9 +23387,9 @@
           "price": null
         },
         {
-          "service": "Peacock",
+          "service": "fuboTV",
           "type": "sub",
-          "url": "https://www.peacocktv.com/watch/asset/movies/air-force-one/efa01a3a-5450-31e3-b1de-a287c549dfad",
+          "url": "https://www.fubo.tv/welcome/program/MV000512430000",
           "price": null
         },
         {
@@ -23426,13 +23426,13 @@
           "service": "Apple TV",
           "type": "buy",
           "url": "https://tv.apple.com/us/movie/air-force-one/umc.cmc.7j395np7q457boqvpd9vi0c8x?at=1000l3V2&ct=app_tv&itscg=30200&playableId=tvs.sbd.9001%3A264126728",
-          "price": 7.99
+          "price": 12.99
         },
         {
           "service": "Fandango at Home",
           "type": "buy",
           "url": "https://athome.fandango.com/content/browse/details/Air-Force-One/12597",
-          "price": 7.99
+          "price": 13.99
         },
         {
           "service": "Amazon",
