@@ -14190,5 +14190,39 @@
       "Pat E. Johnson"
     ],
     "id": 481
+  },
+  {
+    "movie_title": "21 Jump Street",
+    "movie_year": 2012,
+    "director": "Phil Lord",
+    "episode_date": "2026-12-14",
+    "hosts": [
+      "Bill Simmons",
+      "Chris Ryan",
+      "Craig Horlbeck"
+    ],
+    "is_rewatch": false,
+    "episode_label": "",
+    "runtime": "1h 49m",
+    "imdb_rating": null,
+    "rt_audience_score": null,
+    "genre": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "cast": [
+      "Jonah Hill",
+      "Channing Tatum",
+      "Brie Larson",
+      "Dave Franco",
+      "Rob Riggle",
+      "DeRay Davis",
+      "Ice Cube",
+      "Dax Flame",
+      "Chris Parnell",
+      "Ellie Kemper"
+    ],
+    "id": 482
   }
 ]
