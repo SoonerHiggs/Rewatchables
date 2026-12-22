@@ -14224,5 +14224,40 @@
       "Ellie Kemper"
     ],
     "id": 482
+  },
+  {
+    "movie_title": "Scarface",
+    "movie_year": 1983,
+    "director": "Brian De Palma",
+    "episode_date": "2026-12-21",
+    "hosts": [
+      "Bill Simmons",
+      "Chris Ryan",
+      "Sean Fennessey",
+      "Van Lathan"
+    ],
+    "is_rewatch": false,
+    "episode_label": "",
+    "runtime": "2h 50m",
+    "imdb_rating": null,
+    "rt_audience_score": null,
+    "genre": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "cast": [
+      "Al Pacino",
+      "Steven Bauer",
+      "Michelle Pfeiffer",
+      "Mary Elizabeth Mastrantonio",
+      "Robert Loggia",
+      "Miriam Colon",
+      "F. Murray Abraham",
+      "Paul Shenar",
+      "Harris Yulin",
+      "\u00c1ngel Salazar"
+    ],
+    "id": 483
   }
 ]
