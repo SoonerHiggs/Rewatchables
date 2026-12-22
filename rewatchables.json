@@ -43,7 +43,7 @@
     "episode_label": "",
     "runtime": "2h 19m",
     "imdb_rating": 7.3,
-    "rt_audience_score": "91%",
+    "rt_audience_score": "79%",
     "genre": [
       "Comedy",
       "Drama",
@@ -52,7 +52,7 @@
     "cast": [
       "Tom Cruise",
       "Cuba Gooding Jr.",
-      "Ren\u00e9e Zellweger",
+      "Renée Zellweger",
       "Kelly Preston",
       "Jerry O'Connell",
       "Jay Mohr",
@@ -434,7 +434,7 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 51m",
-    "imdb_rating": 7.6,
+    "imdb_rating": 7.4,
     "rt_audience_score": "80%",
     "genre": [
       "Horror",
@@ -594,7 +594,7 @@
     "cast": [
       "Anthony Edwards",
       "Brian Cox",
-      "Chlo\u00eb Sevigny",
+      "Chloë Sevigny",
       "Donal Logue",
       "Elias Koteas",
       "Jake Gyllenhaal",
@@ -658,7 +658,7 @@
       "Ben Affleck",
       "Robin Williams",
       "Minnie Driver",
-      "Stellan Skarsg\u00e5rd",
+      "Stellan Skarsgård",
       "Casey Affleck"
     ]
   },
@@ -718,7 +718,7 @@
       "Gong Li",
       "Naomie Harris",
       "Barry Shabaka Henley",
-      "Ciar\u00e1n Hinds",
+      "Ciarán Hinds",
       "Justin Theroux"
     ]
   },
@@ -768,7 +768,7 @@
     "episode_label": "",
     "runtime": "1h 57m",
     "imdb_rating": 8.1,
-    "rt_audience_score": "77%",
+    "rt_audience_score": "93%",
     "genre": [
       "Comedy",
       "Crime"
@@ -1140,7 +1140,7 @@
     "cast": [
       "Tom Cruise",
       "Jon Voight",
-      "Emmanuelle B\u00e9art",
+      "Emmanuelle Béart",
       "Henry Czerny",
       "Jean Reno",
       "Kristin Scott Thomas"
@@ -1492,8 +1492,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "2h 10m",
-    "imdb_rating": 7.9,
-    "rt_audience_score": "88%",
+    "imdb_rating": 7.8,
+    "rt_audience_score": "93%",
     "genre": [
       "Western",
       "Drama"
@@ -1559,7 +1559,7 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 31m",
-    "imdb_rating": 7.5,
+    "imdb_rating": 7.0,
     "rt_audience_score": "86%",
     "genre": [
       "Comedy"
@@ -1590,7 +1590,7 @@
     "episode_label": "",
     "runtime": "1h 46m",
     "imdb_rating": 6.8,
-    "rt_audience_score": "54%",
+    "rt_audience_score": "74%",
     "genre": [
       "Action",
       "Crime",
@@ -1621,8 +1621,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "2h 11m",
-    "imdb_rating": 6.5,
-    "rt_audience_score": "48%",
+    "imdb_rating": 6.3,
+    "rt_audience_score": "43%",
     "genre": [
       "Action",
       "Drama",
@@ -1632,9 +1632,8 @@
       "Meg Ryan",
       "Russell Crowe",
       "David Morse",
-      "Pamela Gray",
-      "Gottfried John",
-      "Stanley Tucci"
+      "Pamela Reed",
+      "Gottfried John"
     ]
   },
   {
@@ -1752,7 +1751,7 @@
       "Ben Stiller",
       "Janeane Garofalo",
       "Steve Zahn",
-      "Ren\u00e9e Zellweger"
+      "Renée Zellweger"
     ]
   },
   {
@@ -1799,8 +1798,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "2h 13m",
-    "imdb_rating": 7.8,
-    "rt_audience_score": "89%",
+    "imdb_rating": 7.3,
+    "rt_audience_score": "79%",
     "genre": [
       "Comedy",
       "Drama",
@@ -1829,7 +1828,7 @@
     "episode_label": "",
     "runtime": "2h 14m",
     "imdb_rating": 7.4,
-    "rt_audience_score": "76%",
+    "rt_audience_score": "88%",
     "genre": [
       "Drama",
       "Sport"
@@ -2189,10 +2188,10 @@
       "Michael Fassbender",
       "Eli Roth",
       "Diane Kruger",
-      "Daniel Br\u00fchl",
-      "M\u00e9lanie Laurent",
+      "Daniel Brühl",
+      "Mélanie Laurent",
       "Mike Myers",
-      "Denis M\u00e9nochet"
+      "Denis Ménochet"
     ]
   },
   {
@@ -2566,8 +2565,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 23m",
-    "imdb_rating": 6.9,
-    "rt_audience_score": "73%",
+    "imdb_rating": 6.6,
+    "rt_audience_score": "57%",
     "genre": [
       "Comedy",
       "Family"
@@ -2578,7 +2577,9 @@
       "Frederick Koehler",
       "Taliesin Jaffe",
       "Ann Jillian",
-      "Martin Mull"
+      "Martin Mull",
+      "Christopher Lloyd",
+      "Jeffrey Tambor"
     ]
   },
   {
@@ -2716,7 +2717,7 @@
     "episode_label": "",
     "runtime": "3h 0m",
     "imdb_rating": 8.2,
-    "rt_audience_score": "81%",
+    "rt_audience_score": "83%",
     "genre": [
       "Crime",
       "Drama"
@@ -2777,7 +2778,7 @@
     "episode_label": "",
     "runtime": "2h 19m",
     "imdb_rating": 7.4,
-    "rt_audience_score": "87%",
+    "rt_audience_score": "80%",
     "genre": [
       "Crime",
       "Drama",
@@ -2806,8 +2807,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 47m",
-    "imdb_rating": 8.1,
-    "rt_audience_score": "92%",
+    "imdb_rating": 7.8,
+    "rt_audience_score": "81%",
     "genre": [
       "Drama",
       "History",
@@ -2848,7 +2849,7 @@
       "Chris Pine",
       "Rosario Dawson",
       "Kevin Dunn",
-      "Jes\u00fas Gonz\u00e1lez",
+      "Jesús González",
       "Ethan Suplee"
     ]
   },
@@ -3044,8 +3045,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "2h 5m",
-    "imdb_rating": 7.1,
-    "rt_audience_score": "56%",
+    "imdb_rating": 6.5,
+    "rt_audience_score": "60%",
     "genre": [
       "Crime",
       "Comedy"
@@ -3138,8 +3139,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "2h 23m",
-    "imdb_rating": 8.2,
-    "rt_audience_score": "89%",
+    "imdb_rating": 7.8,
+    "rt_audience_score": "84%",
     "genre": [
       "Adventure",
       "Drama"
@@ -3276,8 +3277,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 53m",
-    "imdb_rating": 7.4,
-    "rt_audience_score": "83%",
+    "imdb_rating": 7.5,
+    "rt_audience_score": "79%",
     "genre": [
       "Action",
       "Sci-Fi"
@@ -3286,6 +3287,7 @@
       "Arnold Schwarzenegger",
       "Michael Ironside",
       "Sharon Stone",
+      "Rachel Ticotin",
       "Ronny Cox",
       "Ray Baker",
       "Marshall Bell"
@@ -3429,7 +3431,7 @@
       "Robert De Niro",
       "Jean Reno",
       "Natascha McElhone",
-      "Stellan Skarsg\u00e5rd",
+      "Stellan Skarsgård",
       "Sean Bean",
       "Jonathan Pryce"
     ]
@@ -3448,8 +3450,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 39m",
-    "imdb_rating": 7.5,
-    "rt_audience_score": "81%",
+    "imdb_rating": 7.1,
+    "rt_audience_score": "77%",
     "genre": [
       "Action",
       "Adventure",
@@ -3683,8 +3685,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 57m",
-    "imdb_rating": 6.1,
-    "rt_audience_score": "37%",
+    "imdb_rating": 5.6,
+    "rt_audience_score": "59%",
     "genre": [
       "Comedy",
       "Romance"
@@ -3692,6 +3694,7 @@
     "cast": [
       "Eddie Murphy",
       "Robin Givens",
+      "Halle Berry",
       "David Alan Grier",
       "Geoffrey Holder",
       "Grace Jones",
@@ -3742,8 +3745,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 38m",
-    "imdb_rating": 7,
-    "rt_audience_score": "84%",
+    "imdb_rating": 6.9,
+    "rt_audience_score": "81%",
     "genre": [
       "Comedy"
     ],
@@ -3798,8 +3801,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 50m",
-    "imdb_rating": 6.9,
-    "rt_audience_score": "60%",
+    "imdb_rating": 6.4,
+    "rt_audience_score": "67%",
     "genre": [
       "Comedy",
       "Drama"
@@ -3837,6 +3840,7 @@
       "Jon Favreau",
       "Vince Vaughn",
       "Ron Livingston",
+      "Heather Graham",
       "Patrick Van Horn",
       "Alex Desert",
       "Deena Martin"
@@ -3970,8 +3974,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 41m",
-    "imdb_rating": 7.3,
-    "rt_audience_score": "70%",
+    "imdb_rating": 7.8,
+    "rt_audience_score": "89%",
     "genre": [
       "Comedy",
       "Family",
@@ -4029,7 +4033,7 @@
     "episode_label": "",
     "runtime": "1h 54m",
     "imdb_rating": 7.6,
-    "rt_audience_score": "87%",
+    "rt_audience_score": "88%",
     "genre": [
       "Action",
       "Adventure",
@@ -4038,6 +4042,7 @@
     "cast": [
       "Daniel Day-Lewis",
       "Madeleine Stowe",
+      "Russell Means",
       "Jodhi May",
       "Eric Schweig",
       "Wes Studi",
@@ -4366,6 +4371,40 @@
     ]
   },
   {
+    "movie_title": "Kicking and Screaming",
+    "movie_year": 1995,
+    "director": "Noah Baumbach",
+    "episode_date": "2020-10-06",
+    "hosts": [
+      "Bill Simmons",
+      "Chris Ryan",
+      "Andy Greenwald"
+    ],
+    "is_rewatch": false,
+    "episode_label": "",
+    "runtime": "1h 36m",
+    "imdb_rating": 6.7,
+    "rt_audience_score": "75%",
+    "genre": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "cast": [
+      "Josh Hamilton",
+      "Olivia D'Abo",
+      "Chris Eigeman",
+      "Parker Posey",
+      "Jason Wiles",
+      "Cara Buono",
+      "Carlos Jacott",
+      "Elliott Gould",
+      "Eric Stoltz",
+      "Samuel Gould"
+    ],
+    "id": 467
+  },
+  {
     "id": 148,
     "movie_title": "The Martian",
     "movie_year": 2015,
@@ -4390,7 +4429,7 @@
     "cast": [
       "Matt Damon",
       "Jessica Chastain",
-      "Michael Pe\u00f1a",
+      "Michael Peña",
       "Jeff Daniels",
       "Kate Mara",
       "Sean Bean"
@@ -4532,8 +4571,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 43m",
-    "imdb_rating": 7.7,
-    "rt_audience_score": "83%",
+    "imdb_rating": 7.8,
+    "rt_audience_score": "81%",
     "genre": [
       "Comedy",
       "Family"
@@ -4850,8 +4889,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "2h 16m",
-    "imdb_rating": 8.5,
-    "rt_audience_score": "93%",
+    "imdb_rating": 8.6,
+    "rt_audience_score": "95%",
     "genre": [
       "Action",
       "Sci-Fi"
@@ -4895,7 +4934,7 @@
       "Steve Zahn",
       "Catherine Keener",
       "Isaiah Washington",
-      "Luis Guzm\u00e1n"
+      "Luis Guzmán"
     ]
   },
   {
@@ -5055,8 +5094,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 41m",
-    "imdb_rating": 7,
-    "rt_audience_score": "75%",
+    "imdb_rating": 6.6,
+    "rt_audience_score": "80%",
     "genre": [
       "Crime",
       "Drama"
@@ -5357,7 +5396,7 @@
       "Mel Gibson",
       "Danny Glover",
       "Joe Pesci",
-      "J\u00fcrgen Prochnow",
+      "Jürgen Prochnow",
       "Patsy Kensit",
       "Stuart Wilson"
     ]
@@ -5676,7 +5715,7 @@
     "cast": [
       "Sylvester Stallone",
       "Michael Caine",
-      "Pel\u00e9",
+      "Pelé",
       "Max von Sydow",
       "Daniel Massey",
       "Carole Laure"
@@ -5809,18 +5848,19 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 31m",
-    "imdb_rating": 6.5,
-    "rt_audience_score": "42%",
+    "imdb_rating": 6.4,
+    "rt_audience_score": "66%",
     "genre": [
       "Comedy"
     ],
     "cast": [
       "Norm MacDonald",
-      "Jack Lemmon",
+      "Jack Warden",
       "Artie Lange",
       "Daniel Baldwin",
       "Chris Rock",
-      "Traylor Howard"
+      "Traylor Howard",
+      "Don Rickles"
     ]
   },
   {
@@ -6425,7 +6465,7 @@
     "episode_label": "",
     "runtime": "2h 13m",
     "imdb_rating": 7.6,
-    "rt_audience_score": "93%",
+    "rt_audience_score": "89%",
     "genre": [
       "Drama",
       "Sport"
@@ -6467,7 +6507,7 @@
       "Andreas Katsulas",
       "Daniel Roebuck",
       "Harrison Ford",
-      "Jeroen Krabb\u00e9",
+      "Jeroen Krabbé",
       "Joe Pantoliano",
       "Julianne Moore",
       "Sela Ward",
@@ -6577,8 +6617,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "2h 4m",
-    "imdb_rating": 7.2,
-    "rt_audience_score": "84%",
+    "imdb_rating": 7.7,
+    "rt_audience_score": "88%",
     "genre": [
       "Drama"
     ],
@@ -6604,18 +6644,19 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 54m",
-    "imdb_rating": 7,
+    "imdb_rating": 6.7,
     "rt_audience_score": "85%",
     "genre": [
       "Drama"
     ],
     "cast": [
+      "Anne Hathaway",
       "Rosemarie DeWitt",
-      "Debra Winger",
       "Bill Irwin",
-      "Anna Deavere Smith",
+      "Debra Winger",
       "Tunde Adebimpe",
-      "Nicole Flender"
+      "Mather Zickel",
+      "Anna Deavere Smith"
     ]
   },
   {
@@ -6786,7 +6827,7 @@
     ],
     "cast": [
       "Mark Wahlberg",
-      "Michael Pe\u00f1a",
+      "Michael Peña",
       "Danny Glover",
       "Ned Beatty",
       "Kate Mara",
@@ -6993,7 +7034,7 @@
     "cast": [
       "Eddie Murphy",
       "Judge Reinhold",
-      "J\u00fcrgen Prochnow",
+      "Jürgen Prochnow",
       "Ronny Cox",
       "John Ashton",
       "Brigitte Nielsen"
@@ -7272,8 +7313,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 36m",
-    "imdb_rating": 6.2,
-    "rt_audience_score": "39%",
+    "imdb_rating": 6.6,
+    "rt_audience_score": "82%",
     "genre": [
       "Drama",
       "Sport"
@@ -7282,6 +7323,7 @@
       "Duane Martin",
       "Leon Robinson",
       "Tupac Shakur",
+      "Wood Harris",
       "Marlon Wayans",
       "David MacKenzie",
       "Bernie Mac"
@@ -7309,7 +7351,7 @@
     "cast": [
       "Daniel Day-Lewis",
       "Paul Dano",
-      "Ciar\u00e1n Hinds",
+      "Ciarán Hinds",
       "Kevin J. O'Connor",
       "Dillon Freasier",
       "David Hueso"
@@ -7443,7 +7485,7 @@
     "episode_label": "",
     "runtime": "2h 36m",
     "imdb_rating": 8,
-    "rt_audience_score": "80%",
+    "rt_audience_score": "92%",
     "genre": [
       "Drama"
     ],
@@ -7499,7 +7541,7 @@
     "episode_label": "",
     "runtime": "2h 49m",
     "imdb_rating": 8.6,
-    "rt_audience_score": "93%",
+    "rt_audience_score": "95%",
     "genre": [
       "Drama",
       "War"
@@ -7675,8 +7717,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 51m",
-    "imdb_rating": 7,
-    "rt_audience_score": "90%",
+    "imdb_rating": 6.9,
+    "rt_audience_score": "73%",
     "genre": [
       "Comedy",
       "Action"
@@ -7818,8 +7860,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "2h 7m",
-    "imdb_rating": 7.6,
-    "rt_audience_score": "88%",
+    "imdb_rating": 7.4,
+    "rt_audience_score": "81%",
     "genre": [
       "Thriller",
       "Drama"
@@ -7846,8 +7888,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 32m",
-    "imdb_rating": 7.7,
-    "rt_audience_score": "91%",
+    "imdb_rating": 7.6,
+    "rt_audience_score": "87%",
     "genre": [
       "Comedy",
       "Drama"
@@ -7903,8 +7945,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "2h 9m",
-    "imdb_rating": 7.8,
-    "rt_audience_score": "90%",
+    "imdb_rating": 7.7,
+    "rt_audience_score": "88%",
     "genre": [
       "Drama",
       "Crime"
@@ -7949,7 +7991,7 @@
   },
   {
     "id": 271,
-    "movie_title": "Mission: Impossible\u2014Fallout",
+    "movie_title": "Mission: Impossible—Fallout",
     "movie_year": 2018,
     "director": "Christopher McQuarrie",
     "episode_date": "2022-12-27",
@@ -8166,7 +8208,7 @@
     "episode_label": "",
     "runtime": "1h 45m",
     "imdb_rating": 6.8,
-    "rt_audience_score": "67%",
+    "rt_audience_score": "75%",
     "genre": [
       "Romance",
       "Comedy"
@@ -8196,7 +8238,7 @@
     "episode_label": "",
     "runtime": "2h 7m",
     "imdb_rating": 8.5,
-    "rt_audience_score": "97%",
+    "rt_audience_score": "94%",
     "genre": [
       "Drama",
       "Music"
@@ -8292,9 +8334,9 @@
     "cast": [
       "Will Smith",
       "Martin Lawrence",
-      "T\u00e9a Leoni",
+      "Téa Leoni",
       "Joe Pantoliano",
-      "Tch\u00e9ky Karyo",
+      "Tchéky Karyo",
       "Muse Watson"
     ]
   },
@@ -8341,7 +8383,7 @@
     "episode_label": "",
     "runtime": "2h 2m",
     "imdb_rating": 7.3,
-    "rt_audience_score": "80%",
+    "rt_audience_score": "77%",
     "genre": [
       "Crime",
       "Drama",
@@ -8429,7 +8471,7 @@
     "episode_label": "",
     "runtime": "1h 57m",
     "imdb_rating": 8.5,
-    "rt_audience_score": "93%",
+    "rt_audience_score": "94%",
     "genre": [
       "Sci-Fi",
       "Horror"
@@ -8437,6 +8479,7 @@
     "cast": [
       "Sigourney Weaver",
       "Tom Skerritt",
+      "Veronica Cartwright",
       "John Hurt",
       "Ian Holm",
       "Yaphet Kotto",
@@ -8456,8 +8499,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 50m",
-    "imdb_rating": 5.6,
-    "rt_audience_score": "35%",
+    "imdb_rating": 5.9,
+    "rt_audience_score": "40%",
     "genre": [
       "Action",
       "Thriller"
@@ -8641,7 +8684,7 @@
       "Lauren Holly",
       "Karen Duffy",
       "Charles Rocket",
-      "Ren H\u00f6ek"
+      "Ren Höek"
     ]
   },
   {
@@ -8717,8 +8760,8 @@
     "id": 297,
     "episode_label": "",
     "runtime": "1h 47m",
-    "imdb_rating": 7.8,
-    "rt_audience_score": "83%",
+    "imdb_rating": 6.6,
+    "rt_audience_score": "71%",
     "genre": [
       "Comedy"
     ],
@@ -8806,7 +8849,7 @@
     "episode_label": "",
     "runtime": "1h 59m",
     "imdb_rating": 7.6,
-    "rt_audience_score": "97%",
+    "rt_audience_score": "87%",
     "genre": [
       "Comedy",
       "Crime"
@@ -8834,8 +8877,8 @@
     "id": 301,
     "episode_label": "",
     "runtime": "2h 3m",
-    "imdb_rating": 7.7,
-    "rt_audience_score": "87%",
+    "imdb_rating": 7.4,
+    "rt_audience_score": "80%",
     "genre": [
       "Crime",
       "Drama"
@@ -8892,8 +8935,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "3h 0m",
-    "imdb_rating": 8.1,
-    "rt_audience_score": "94%",
+    "imdb_rating": 8.3,
+    "rt_audience_score": "91%",
     "genre": [
       "Biography",
       "Drama",
@@ -8951,7 +8994,7 @@
     "id": 305,
     "episode_label": "",
     "runtime": "1h 38m",
-    "imdb_rating": 7.6,
+    "imdb_rating": 7.3,
     "rt_audience_score": "85%",
     "genre": [
       "Comedy"
@@ -8992,7 +9035,7 @@
       "Nicole Kidman",
       "Sydney Pollack",
       "Marie Richardson",
-      "Rade \u0160erbed\u017eija",
+      "Rade Šerbedžija",
       "Todd Field",
       "Vinessa Shaw"
     ]
@@ -9011,8 +9054,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 37m",
-    "imdb_rating": 7.2,
-    "rt_audience_score": "86%",
+    "imdb_rating": 6.8,
+    "rt_audience_score": "80%",
     "genre": [
       "Drama",
       "Romance",
@@ -9051,7 +9094,7 @@
     "cast": [
       "Denzel Washington",
       "Marton Csokas",
-      "Chlo\u00eb Grace Moretz",
+      "Chloë Grace Moretz",
       "David Meunier",
       "Johnny Skourtis",
       "Haley Bennett"
@@ -9080,9 +9123,9 @@
       "Bill Murray",
       "Scarlett Johansson",
       "Giovanni Ribisi",
-      "Yoko Taki",
       "Anna Faris",
-      "Fumihiko Tatsuzaki"
+      "Akiko Takeshita",
+      "Fumihiro Hayashi"
     ]
   },
   {
@@ -9158,8 +9201,8 @@
     "id": 312,
     "episode_label": "",
     "runtime": "1h 43m",
-    "imdb_rating": 7,
-    "rt_audience_score": "68%",
+    "imdb_rating": 7.1,
+    "rt_audience_score": "77%",
     "genre": [
       "Comedy",
       "Drama"
@@ -9478,8 +9521,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "2h 2m",
-    "imdb_rating": 6.7,
-    "rt_audience_score": "48%",
+    "imdb_rating": 6.6,
+    "rt_audience_score": "61%",
     "genre": [
       "Drama",
       "Thriller"
@@ -9508,8 +9551,8 @@
     "id": 324,
     "episode_label": "",
     "runtime": "1h 37m",
-    "imdb_rating": 7.9,
-    "rt_audience_score": "89%",
+    "imdb_rating": 7.5,
+    "rt_audience_score": "86%",
     "genre": [
       "Comedy",
       "Family"
@@ -9517,10 +9560,13 @@
     "cast": [
       "Chevy Chase",
       "Beverly D'Angelo",
+      "Randy Quaid",
+      "Diane Ladd",
+      "John Randolph",
+      "E.G. Marshall",
       "Juliette Lewis",
       "Johnny Galecki",
-      "Jane Krakowski",
-      "Dan Aykroyd"
+      "Jane Krakowski"
     ]
   },
   {
@@ -9545,6 +9591,7 @@
     "cast": [
       "Steven Seagal",
       "Gary Busey",
+      "Erika Eleniak",
       "Tommy Lee Jones",
       "Colm Meaney",
       "Patrick O'Neal",
@@ -9721,7 +9768,7 @@
       "Andreas Katsulas",
       "Daniel Roebuck",
       "Harrison Ford",
-      "Jeroen Krabb\u00e9",
+      "Jeroen Krabbé",
       "Joe Pantoliano",
       "Julianne Moore",
       "Sela Ward",
@@ -9776,7 +9823,7 @@
     "episode_label": "Live from Philadelphia",
     "runtime": "2h 13m",
     "imdb_rating": 7.5,
-    "rt_audience_score": "84%",
+    "rt_audience_score": "89%",
     "genre": [
       "Drama",
       "Sport"
@@ -9865,8 +9912,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 59m",
-    "imdb_rating": 6.9,
-    "rt_audience_score": "75%",
+    "imdb_rating": 6.8,
+    "rt_audience_score": "73%",
     "genre": [
       "Comedy",
       "Drama"
@@ -9983,7 +10030,7 @@
     "episode_label": "",
     "runtime": "1h 56m",
     "imdb_rating": 7,
-    "rt_audience_score": "72%",
+    "rt_audience_score": "71%",
     "genre": [
       "Comedy",
       "Drama"
@@ -9992,7 +10039,7 @@
       "Michael Douglas",
       "Kathleen Turner",
       "Danny DeVito",
-      "Marianne S\u00e4gebrecht",
+      "Marianne Sägebrecht",
       "Don Knotts",
       "Reginald VelJohnson"
     ]
@@ -10130,7 +10177,7 @@
     "episode_label": "Revisit",
     "runtime": "2h 19m",
     "imdb_rating": 7.3,
-    "rt_audience_score": "91%",
+    "rt_audience_score": "79%",
     "genre": [
       "Comedy",
       "Drama",
@@ -10142,7 +10189,7 @@
       "Jay Mohr",
       "Jerry O'Connell",
       "Kelly Preston",
-      "Ren\u00e9e Zellweger",
+      "Renée Zellweger",
       "Tom Cruise"
     ]
   },
@@ -10189,8 +10236,8 @@
     "id": 347,
     "episode_label": "",
     "runtime": "1h 32m",
-    "imdb_rating": 7.3,
-    "rt_audience_score": "89%",
+    "imdb_rating": 7.1,
+    "rt_audience_score": "80%",
     "genre": [
       "Comedy",
       "Drama"
@@ -10371,7 +10418,7 @@
     "cast": [
       "Leslie Nielsen",
       "Priscilla Presley",
-      "Ricardo Montalb\u00e1n",
+      "Ricardo Montalbán",
       "George Kennedy",
       "O.J. Simpson",
       "Susan Beaubian"
@@ -10401,6 +10448,7 @@
       "Michael York",
       "Heather Graham",
       "Verne Troyer",
+      "Robert Wagner",
       "Rob Lowe"
     ]
   },
@@ -10612,6 +10660,39 @@
     ]
   },
   {
+    "movie_title": "The Grand Budapest Hotel",
+    "movie_year": 2014,
+    "director": "Wes Anderson",
+    "episode_date": "2024-08-13",
+    "hosts": [
+      "Chris Ryan",
+      "Sean Fennessey",
+      "Andy Greenwald"
+    ],
+    "is_rewatch": false,
+    "episode_label": "",
+    "runtime": "1h 40m",
+    "imdb_rating": 8.1,
+    "rt_audience_score": "87%",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "cast": [
+      "Ralph Fiennes",
+      "F. Murray Abraham",
+      "Mathieu Amalric",
+      "Adrien Brody",
+      "Willem Dafoe",
+      "Jeff Goldblum",
+      "Harvey Keitel",
+      "Jude Law",
+      "Bill Murray",
+      "Edward Norton"
+    ],
+    "id": 460
+  },
+  {
     "id": 362,
     "movie_title": "Rudy",
     "movie_year": 1993,
@@ -10625,7 +10706,7 @@
     "episode_label": "",
     "runtime": "1h 54m",
     "imdb_rating": 7.5,
-    "rt_audience_score": "91%",
+    "rt_audience_score": "90%",
     "genre": [
       "Sport",
       "Drama"
@@ -10709,7 +10790,7 @@
     "episode_label": "",
     "runtime": "1h 47m",
     "imdb_rating": 8.2,
-    "rt_audience_score": "87%",
+    "rt_audience_score": "90%",
     "genre": [
       "Drama",
       "Mystery",
@@ -11214,7 +11295,7 @@
       "Ethan Hawke",
       "Julie Delpy",
       "Andrea Eckert",
-      "Hanno P\u00f6schl",
+      "Hanno Pöschl",
       "Karl Markovics",
       "Christine Ostermayer"
     ]
@@ -11291,8 +11372,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 35m",
-    "imdb_rating": 7.3,
-    "rt_audience_score": "87%",
+    "imdb_rating": 7.0,
+    "rt_audience_score": "84%",
     "genre": [
       "Comedy"
     ],
@@ -11352,7 +11433,7 @@
     "episode_label": "",
     "runtime": "2h",
     "imdb_rating": 8.1,
-    "rt_audience_score": "93%",
+    "rt_audience_score": "69%",
     "genre": [
       "Drama",
       "Sport"
@@ -11482,7 +11563,7 @@
       "Ben Affleck",
       "Robin Williams",
       "Minnie Driver",
-      "Stellan Skarsg\u00e5rd",
+      "Stellan Skarsgård",
       "Casey Affleck"
     ]
   },
@@ -11618,7 +11699,7 @@
     "episode_label": "",
     "runtime": "2h 1m",
     "imdb_rating": 8.6,
-    "rt_audience_score": "93%",
+    "rt_audience_score": "96%",
     "genre": [
       "Adventure",
       "Fantasy",
@@ -11628,6 +11709,8 @@
       "Mark Hamill",
       "Harrison Ford",
       "Carrie Fisher",
+      "Alec Guinness",
+      "Peter Cushing",
       "Peter Mayhew",
       "Anthony Daniels",
       "Kenny Baker"
@@ -11646,8 +11729,8 @@
     "id": 397,
     "episode_label": "",
     "runtime": "1h 33m",
-    "imdb_rating": 7.3,
-    "rt_audience_score": "83%",
+    "imdb_rating": 6.9,
+    "rt_audience_score": "69%",
     "genre": [
       "Action",
       "Crime",
@@ -11684,7 +11767,7 @@
     ],
     "cast": [
       "Richard Dreyfuss",
-      "Fran\u00e7ois Truffaut",
+      "François Truffaut",
       "Teri Garr",
       "Melinda Dillon",
       "Bob Balaban",
@@ -11735,8 +11818,8 @@
     "id": 400,
     "episode_label": "",
     "runtime": "1h 31m",
-    "imdb_rating": 6.3,
-    "rt_audience_score": "73%",
+    "imdb_rating": 6.1,
+    "rt_audience_score": "53%",
     "genre": [
       "Action",
       "Crime"
@@ -11910,7 +11993,7 @@
     "episode_label": "",
     "runtime": "2h 0m",
     "imdb_rating": 6.5,
-    "rt_audience_score": "68%",
+    "rt_audience_score": "60%",
     "genre": [
       "Comedy",
       "Romance"
@@ -11967,8 +12050,8 @@
     "id": 408,
     "episode_label": "",
     "runtime": "2h 14m",
-    "imdb_rating": 7.6,
-    "rt_audience_score": "84%",
+    "imdb_rating": 7.7,
+    "rt_audience_score": "82%",
     "genre": [
       "Drama",
       "Romance"
@@ -12024,8 +12107,8 @@
     "id": 410,
     "episode_label": "",
     "runtime": "2h 5m",
-    "imdb_rating": 7.5,
-    "rt_audience_score": "72%",
+    "imdb_rating": 6.5,
+    "rt_audience_score": "62%",
     "genre": [
       "Sci-Fi",
       "Action"
@@ -12138,8 +12221,8 @@
     "id": 414,
     "episode_label": "",
     "runtime": "1h 36m",
-    "imdb_rating": 6.9,
-    "rt_audience_score": "72%",
+    "imdb_rating": 6.7,
+    "rt_audience_score": "75%",
     "genre": [
       "Drama",
       "Action"
@@ -12377,6 +12460,7 @@
     ],
     "cast": [
       "Jim Carrey",
+      "Ed Harris",
       "Laura Linney",
       "Noah Emmerich",
       "Ned Beatty",
@@ -12411,7 +12495,7 @@
       "Carla Gugino",
       "Stan Shaw",
       "Kevin Dunn",
-      "Luis Guzm\u00e1n"
+      "Luis Guzmán"
     ]
   },
   {
@@ -12730,7 +12814,7 @@
     "cast": [
       "Anthony Edwards",
       "Brian Cox",
-      "Chlo\u00eb Sevigny",
+      "Chloë Sevigny",
       "Donal Logue",
       "Elias Koteas",
       "Jake Gyllenhaal",
@@ -13019,7 +13103,7 @@
     "episode_label": "",
     "runtime": "1h 32m",
     "imdb_rating": 6.6,
-    "rt_audience_score": "81%",
+    "rt_audience_score": "73%",
     "genre": [
       "Drama",
       "Music"
@@ -13077,8 +13161,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 51m",
-    "imdb_rating": 6.7,
-    "rt_audience_score": "68%",
+    "imdb_rating": 6.3,
+    "rt_audience_score": "52%",
     "genre": [
       "Action",
       "Comedy"
@@ -13342,7 +13426,7 @@
     "episode_label": "",
     "runtime": "1h 29m",
     "imdb_rating": 5.6,
-    "rt_audience_score": "38%",
+    "rt_audience_score": "37%",
     "genre": [
       "Crime",
       "Drama",
@@ -13485,39 +13569,6 @@
       "Frank Vincent"
     ],
     "id": 459
-  },
-  {
-    "movie_title": "The Grand Budapest Hotel",
-    "movie_year": 2014,
-    "director": "Wes Anderson",
-    "episode_date": "2024-08-13",
-    "hosts": [
-      "Chris Ryan",
-      "Sean Fennessey",
-      "Andy Greenwald"
-    ],
-    "is_rewatch": false,
-    "episode_label": "",
-    "runtime": "1h 40m",
-    "imdb_rating": 8.1,
-    "rt_audience_score": "87%",
-    "genre": [
-      "Comedy",
-      "Drama"
-    ],
-    "cast": [
-      "Ralph Fiennes",
-      "F. Murray Abraham",
-      "Mathieu Amalric",
-      "Adrien Brody",
-      "Willem Dafoe",
-      "Jeff Goldblum",
-      "Harvey Keitel",
-      "Jude Law",
-      "Bill Murray",
-      "Edward Norton"
-    ],
-    "id": 460
   },
   {
     "movie_title": "Hitch",
@@ -13699,40 +13750,6 @@
       "Alan Ruck"
     ],
     "id": 466
-  },
-  {
-    "movie_title": "Kicking and Screaming",
-    "movie_year": 1995,
-    "director": "Noah Baumbach",
-    "episode_date": "2020-10-06",
-    "hosts": [
-      "Bill Simmons",
-      "Chris Ryan",
-      "Andy Greenwald"
-    ],
-    "is_rewatch": false,
-    "episode_label": "",
-    "runtime": "1h 36m",
-    "imdb_rating": "7.2",
-    "rt_audience_score": "75%",
-    "genre": [
-      "Comedy",
-      "Drama",
-      "Romance"
-    ],
-    "cast": [
-      "Josh Hamilton",
-      "Olivia D'Abo",
-      "Chris Eigeman",
-      "Parker Posey",
-      "Jason Wiles",
-      "Cara Buono",
-      "Carlos Jacott",
-      "Elliott Gould",
-      "Eric Stoltz",
-      "Samuel Gould"
-    ],
-    "id": 467
   },
   {
     "movie_title": "Apollo 13",
@@ -14192,6 +14209,40 @@
     "id": 481
   },
   {
+    "id": 483,
+    "movie_title": "Any Given Sunday",
+    "movie_year": 1999,
+    "director": "Oliver Stone",
+    "episode_date": "2026-12-07",
+    "hosts": [
+      "Bill Simmons",
+      "Chris Ryan",
+      "Van Lathan",
+      "Mallory Rubin"
+    ],
+    "is_rewatch": true,
+    "episode_label": "Live from Seattle",
+    "runtime": "2h 42m",
+    "imdb_rating": 6.8,
+    "rt_audience_score": "43%",
+    "genre": [
+      "Drama",
+      "Sport"
+    ],
+    "cast": [
+      "Al Pacino",
+      "Cameron Diaz",
+      "Dennis Quaid",
+      "James Woods",
+      "Matthew Modine",
+      "Jamie Foxx",
+      "Ann-Margret",
+      "Aaron Eckhart",
+      "LL Cool J",
+      "Jim Brown"
+    ]
+  },
+  {
     "movie_title": "21 Jump Street",
     "movie_year": 2012,
     "director": "Phil Lord",
@@ -14204,8 +14255,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "1h 49m",
-    "imdb_rating": null,
-    "rt_audience_score": null,
+    "imdb_rating": 7.2,
+    "rt_audience_score": "83%",
     "genre": [
       "Action",
       "Comedy",
@@ -14239,8 +14290,8 @@
     "is_rewatch": false,
     "episode_label": "",
     "runtime": "2h 50m",
-    "imdb_rating": null,
-    "rt_audience_score": null,
+    "imdb_rating": 8.3,
+    "rt_audience_score": "93%",
     "genre": [
       "Action",
       "Crime",
@@ -14256,8 +14307,8 @@
       "F. Murray Abraham",
       "Paul Shenar",
       "Harris Yulin",
-      "\u00c1ngel Salazar"
+      "Ángel Salazar"
     ],
-    "id": 483
+    "id": 484
   }
 ]
